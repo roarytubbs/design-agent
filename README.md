@@ -24,6 +24,12 @@ The skill inspects the artifact, creates task scenarios, evaluates them through 
 
 Canonical skill docs live in [SKILL.md](skills/synthetic-usability-testing/SKILL.md). The supporting rubrics and templates live in that skill's `references/` folder.
 
+### `brand-marketing-director`
+
+Develop a brand, critique creative work, plan a campaign, or evaluate growth. The skill connects audience research and positioning to Figma design decisions, production checks, search visibility, ecommerce listings, and pricing.
+
+Start with [SKILL.md](skills/brand-marketing-director/SKILL.md). The [marketing index](skills/brand-marketing-director/references/marketing.md) includes 53 guides by [Corey Haines](https://github.com/coreyhaines31/marketingskills) under the [MIT license](skills/brand-marketing-director/references/corey/LICENSE). Companion tools and paid data services require separate access. Keep individual brand records outside this shared skill.
+
 ## Roadmap
 
 Potential future skills:
@@ -42,6 +48,7 @@ Install any skill by copying its folder into a supported skills directory. For e
 ```bash
 mkdir -p ~/.codex/skills
 cp -R skills/synthetic-usability-testing ~/.codex/skills/
+cp -R skills/brand-marketing-director ~/.codex/skills/
 ```
 
 Project-local installs work the same way:
@@ -49,6 +56,7 @@ Project-local installs work the same way:
 ```bash
 mkdir -p .codex/skills
 cp -R skills/synthetic-usability-testing .codex/skills/
+cp -R skills/brand-marketing-director .codex/skills/
 ```
 
 Each installable skill should remain self-contained under `skills/<skill-name>/`.

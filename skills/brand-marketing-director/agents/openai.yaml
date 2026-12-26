@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand & Marketing Director"
+  short_description: "Direct brand, creative, SEO and growth work"
+  default_prompt: "Use $brand-marketing-director to audit my brand and prioritize three changes for the next launch."

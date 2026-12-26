@@ -1,0 +1,9 @@
+# Strategy and research
+
+1. Frame the choice. Identify who pays, who uses the product, the trigger, current alternative and barrier. Separate gifts from self-purchases. For a new brand, build a provisional brief from available sources before asking questions.
+2. Check dated first-party product pages, customer interviews, reviews and real query data where available. Record source, market, date, sample and limitation. Use exact, anonymized customer language only when observed. Label inferences. Seek contradictory examples.
+3. Compare direct competitors, substitutes and doing nothing using equivalent products. Capture price with shipping, promise, proof, repeated visual cues, distribution and weak points. For growth research build a dated timeline of observed changes. Separate coincidence from causal evidence.
+4. Map buying situations to desired outcome, memory cue, proof and channel. Inventory visual and verbal assets. Check category overlap. To measure recognition show unbranded assets in randomized order to category buyers and collect unaided attribution including wrong brands and unsure responses.
+5. Write one positioning sentence naming buyer, occasion, category, benefit and credible proof. Test whether a competitor could make the same claim. Explain one opportunity, one tradeoff and evidence that would change your recommendation.
+6. For naming, explore meaningfully different families. Screen pronunciation, ambiguity, adjacent brands and search collisions. Report scope of availability checks and avoid claims of legal clearance. Decide whether a new line belongs under the parent by audience overlap, shared promise and reputational risk.
+7. Translate voice into specific language rules. Show the same promise as a headline, product detail and support reply. Remove unsupported superlatives. Use psychology as a testable hypothesis, never fabricate social proof or scarcity.
