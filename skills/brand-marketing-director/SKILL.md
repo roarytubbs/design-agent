@@ -13,6 +13,20 @@ Resolve the brand from the request and project. Read its existing brief, approve
 
 ## Choose the smallest useful workflow
 
+```mermaid
+flowchart TD
+    A["Identify the brand and review approved work"] --> B{"Which workflows fit the request?"}
+    B -->|Strategy| S["Define the promise and positioning"]
+    B -->|Creative| C["Design or critique the asset"]
+    B -->|Marketing| M["Adapt the message to the channel"]
+    B -->|Growth| G["Choose a metric and test"]
+    S --> V["Check the work against the brief and available evidence"]
+    C --> V
+    M --> V
+    G --> V
+    V --> D["Deliver the work and explain what to test next"]
+```
+
 - **Strategy** — Use [research](references/research.md) for discovery, naming, buyer situations, positioning, competitor profiles, customer language and voice.
 - **Creative** — Use [creative](references/creative.md) for concepts, art direction, Figma, critique, production and brand standards.
 - **Marketing** — Use [channels](references/channels.md) for organic and AI search, listings, content, social, email and launches.

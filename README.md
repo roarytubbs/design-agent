@@ -16,6 +16,17 @@ The repo starts with synthetic usability testing, but the intent is broader: des
 
 ## Skills
 
+```mermaid
+flowchart TD
+    Q{"What do you need to decide?"}
+    Q -->|"Where might users get stuck?"| U["Synthetic usability testing"]
+    Q -->|"How should we position or grow a brand?"| B["Brand and marketing director"]
+    U --> T["Inspect tasks and challenge findings"]
+    T --> R["Ranked risks, fixes and questions for users"]
+    B --> C["Choose strategy, creative, marketing or growth"]
+    C --> D["Brand brief, asset, campaign or experiment"]
+```
+
 ### `synthetic-usability-testing`
 
 Runs a structured synthetic usability test against URLs, prototypes, Figma files, screenshots, docs, CLI/API workflows, and other interface artifacts.

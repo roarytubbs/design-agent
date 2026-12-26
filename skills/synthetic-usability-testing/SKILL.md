@@ -26,6 +26,22 @@ Ask for missing input only when it would materially change the test. Otherwise p
 
 ## Workflow
 
+```mermaid
+flowchart TD
+    A["Define success and review prior evidence"] --> B{"Can the artifact be inspected?"}
+    B -->|No| P["Deliver a test plan"]
+    B -->|Yes| C["Use supplied tasks or create 3–5 scenarios"]
+    C --> D["Explorer records observations without severity"]
+    D -->|Scenario pass| U["Task completion and recovery"]
+    D -->|Scenario pass| V["Persona perspectives"]
+    D -->|Scenario pass| H["Usability heuristics"]
+    U --> R["Reporter combines the three reviews and rates findings"]
+    V --> R
+    H --> R
+    R --> F["Verifier challenges evidence, severity and fixes"]
+    F --> G["Report with verification notes and a human validation plan"]
+```
+
 ### 1. Frame the test
 
 Define the boundary before evaluating:
